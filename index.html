@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAIZ PORTOFOLIO</title>
+  <meta name="description" content="Portofolio pribadi bertema game cyberpunk.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Tomorrow:ital,wght@0,400;0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="boot" aria-hidden="true"><pre id="bootText"></pre></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Bar HUD di atas -->
+  <header class="hud-bar">
+    <a href="#home" class="brand">FAIZ<span>//PORTOFOLIO</span></a>
+    <nav class="hud-nav" aria-label="Menu utama">
+      <a href="#home" class="nav-key active" data-target="home">Home</a>
+      <a href="#profil" class="nav-key" data-target="profil">Profil</a>
+      <a href="#keahlian" class="nav-key" data-target="keahlian">Keahlian</a>
+      <a href="#proyek" class="nav-key" data-target="proyek">Proyek</a>
+      <a href="#kontak" class="nav-key" data-target="kontak">Kontak</a>
+    </nav>
+    <button class="mode-btn" id="modeBtn" type="button" aria-pressed="false" title="Ganti mode warna">
+      <span class="mode-dot"></span><span id="modeLabel">Mode Kuning</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HOME: layar judul game -->
+    <section id="home" class="section hero">
+      <span class="corner corner-tl">KELAS <b>XI/TKJ 1</b></span>
+      <span class="corner corner-tr">KELAS</span>
+
+      <div class="container-xl text-center">
+        <div class="reticle">
+          <div class="ring" aria-hidden="true"></div>
+          <div class="octa-outer"><div class="octa-inner"><img src="assets/foto.jpg" alt="Foto profil" width="364" height="515"></div></div>
+        </div>
+
+        <p class="school-line">SMKN 1 KOTA BLITAR &middot; TEKNIK KOMPUTER DAN JARINGAN
+        </p>
+        <h1 class="glitch" data-text="NAMA">FAIZ
+        </h1>
+        <h2 class="tagline">Merangkai kode, membangun pengalaman web.</h2>
+        <p class="lead-text">Pelajar yang suka mengubah ide menjadi halaman web yang rapi, responsif, dan benar-benar berfungsi.</p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+          <a href="#profil" class="btn-cyber btn-fill">Lihat Profil</a>
+          <a href="#kontak" class="btn-cyber btn-line">Hubungi Saya</a>
+        </div>
+
+        <div class="status-strip">
+          <div><span>Player</span><strong>FAIZ</strong></div>
+          <div><span>Class</span><strong>Pelajar</strong></div>
+          <div><span>Level</span><strong>17</strong></div>
+          <div class="xp-cell">
+            <span>XP minggu ini <em id="hpText">50%</em></span>
+            <div class="hp-bar"><div class="hp-fill" id="hpFill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL: tab lembar karakter -->
+    <section id="profil" class="section">
+      <div class="container-xl">
+        <h2 class="sec-title">Data Diri</h2>
+
+        <div class="sheet">
+          <div class="sheet-tabs" role="tablist" aria-label="Isi profil">
+            <button type="button" role="tab" class="sheet-tab active" id="tab-data" aria-selected="true" aria-controls="pane-data">Data Diri</button>
+            <button type="button" role="tab" class="sheet-tab" id="tab-brand" aria-selected="false" aria-controls="pane-brand" tabindex="-1">Personal Branding</button>
+          </div>
+
+          <div class="sheet-body">
+            <div role="tabpanel" id="pane-data" aria-labelledby="tab-data" class="sheet-pane active">
+              <dl class="tile-grid">
+                <div class="tile"><dt>Nama</dt><dd>Faiz Syahrul Mukharom</dd></div>
+                <div class="tile"><dt>Kelas</dt><dd>XI TKJ 1</dd></div>
+                <div class="tile"><dt>Sekolah</dt><dd>SMKN 1 KOTA BLITAR</dd></div>
+                <div class="tile"><dt>Jurusan</dt><dd>TEKNIK KOMPUTER DAN JARINGAN</dd></div>
+                <div class="tile tile-wide"><dt>Fokus</dt><dd>FOKUS BELAJAR</dd></div>
+              </dl>
+              <p class="mb-0">Saya sedang mendalami pengembangan web, mulai dari menyusun struktur halaman dengan HTML5 semantik, mengatur tampilan dengan CSS3, hingga membuat halaman lebih hidup dengan JavaScript. Saya juga mengerjakan proyek seperti aplikasi kasir sederhana untuk melatih logika dan interaksi.</p>
+            </div>
+
+            <div role="tabpanel" id="pane-brand" aria-labelledby="tab-brand" class="sheet-pane" hidden>
+              <h3 class="brand-line">Dari ide sederhana,<br>jadi web yang rapi dan berguna.</h3>
+              <p>Saya membangun tampilan web yang bersih, responsif, dan mudah dipakai, dengan struktur kode yang rapi dan semangat belajar dari setiap proyek.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">Teliti</span>
+                <span class="chip">Kreatif</span>
+                <span class="chip">Cepat belajar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN: gauge melingkar -->
+    <section id="keahlian" class="section">
+      <div class="container-xl">
+        <h2 class="sec-title">Keahlian</h2>
+        <div class="row g-4 gauge-row">
+          <div class="col-12 col-md-4">
+            <div class="gauge" data-value="50">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="g-track" cx="60" cy="60" r="48"/>
+                <circle class="g-fill" cx="60" cy="60" r="48"/>
+              </svg>
+              <span class="g-val">0%</span>
+              <p class="g-name">HTML5 Semantik &amp; Struktur Web</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="gauge" data-value="48">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="g-track" cx="60" cy="60" r="48"/>
+                <circle class="g-fill" cx="60" cy="60" r="48"/>
+              </svg>
+              <span class="g-val">0%</span>
+              <p class="g-name">CSS3, Flexbox/Grid &amp; Tailwind CSS</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="gauge" data-value="45">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="g-track" cx="60" cy="60" r="48"/>
+                <circle class="g-fill" cx="60" cy="60" r="48"/>
+              </svg>
+              <span class="g-val">0%</span>
+              <p class="g-name">JavaScript (DOM Manipulation &amp; Event Handling)</p>
+            </div>
+          </div>
+        </div>
+        <p class="note text-center">Persentase adalah progress belajar.</p>
+      </div>
+    </section>
+
+    <!-- PROYEK: pilih misi -->
+    <section id="proyek" class="section">
+      <div class="container-xl">
+        <h2 class="sec-title">Proyek</h2>
+
+        <div class="mission-select">
+          <div class="mission-list" role="tablist" aria-label="Daftar proyek">
+            <button type="button" role="tab" class="mission-btn active" id="m-tab-1" aria-selected="true" aria-controls="m-1">
+              <span>Network Lab</span><small>Jaringan</small>
+            </button>
+            <button type="button" role="tab" class="mission-btn" id="m-tab-2" aria-selected="false" aria-controls="m-2" tabindex="-1">
+              <span>Web Design</span><small>Web</small>
+            </button>
+            <button type="button" role="tab" class="mission-btn" id="m-tab-3" aria-selected="false" aria-controls="m-3" tabindex="-1">
+              <span>Database</span><small>Database</small>
+            </button>
+            <button type="button" role="tab" class="mission-btn" id="m-tab-4" aria-selected="false" aria-controls="m-4" tabindex="-1">
+              <span>Aplikasi Kasir</span><small>Web</small>
+            </button>
+          </div>
+
+          <div class="mission-view">
+            <article role="tabpanel" id="m-1" aria-labelledby="m-tab-1" class="mission-pane active">
+              <div class="mission-art"><h3>Network<br>Lab</h3></div>
+              <div class="mission-body">
+                <div class="mission-text">
+                  <h4>Konfigurasi Jaringan</h4>
+                  <p>Merancang topologi jaringan sederhana, mengatur pengalamatan IP, dan melakukan konfigurasi dasar pada router dan switch.</p>
+                </div>
+                <button type="button" class="shot" data-full="assets/proyek-1.jpg" data-alt="Tangkapan layar WinBox MikroTik: Address List, Route List, DHCP Server, dan Firewall NAT" data-caption="Network Lab: konfigurasi router MikroTik di WinBox" aria-label="Perbesar foto: Network Lab: konfigurasi router MikroTik di WinBox">
+                  <img src="assets/proyek-1.jpg" alt="Tangkapan layar WinBox MikroTik: Address List, Route List, DHCP Server, dan Firewall NAT" loading="lazy">
+                  <span class="shot-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 100 12 6 6 0 000-12z M15 15l5 5 M10 7v6 M7 10h6"/></svg>Perbesar</span>
+                </button>
+              </div>
+            </article>
+            <article role="tabpanel" id="m-2" aria-labelledby="m-tab-2" class="mission-pane" hidden>
+              <div class="mission-art"><h3>Web<br>Design</h3></div>
+              <div class="mission-body">
+                <div class="mission-text">
+                  <h4>Website Portofolio</h4>
+                  <p>Situs portofolio pribadi yang responsif, dibangun dengan HTML, CSS, JavaScript, dan Bootstrap, lalu dipublikasikan lewat GitHub Pages.</p>
+                </div>
+                <button type="button" class="shot" data-full="assets/proyek-2.jpg" data-alt="Tampilan website portofolio: profil singkat dan bagian kompetensi teknis" data-caption="Web Design: tampilan website portofolio" aria-label="Perbesar foto: Web Design: tampilan website portofolio">
+                  <img src="assets/proyek-2.jpg" alt="Tampilan website portofolio: profil singkat dan bagian kompetensi teknis" loading="lazy">
+                  <span class="shot-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 100 12 6 6 0 000-12z M15 15l5 5 M10 7v6 M7 10h6"/></svg>Perbesar</span>
+                </button>
+              </div>
+            </article>
+            <article role="tabpanel" id="m-3" aria-labelledby="m-tab-3" class="mission-pane" hidden>
+              <div class="mission-art"><h3>Data<br>Base</h3></div>
+              <div class="mission-body">
+                <div class="mission-text">
+                  <h4>Database MySQL</h4>
+                  <p>Merancang struktur database MySQL, mulai dari pembuatan tabel dan relasi hingga pengelolaan hak akses pengguna.</p>
+                </div>
+                <button type="button" class="shot" data-full="assets/proyek-3.jpg" data-alt="phpMyAdmin menampilkan isi tabel item hasil query SELECT" data-caption="Database: isi tabel item di phpMyAdmin" aria-label="Perbesar foto: Database: isi tabel item di phpMyAdmin">
+                  <img src="assets/proyek-3.jpg" alt="phpMyAdmin menampilkan isi tabel item hasil query SELECT" loading="lazy">
+                  <span class="shot-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 100 12 6 6 0 000-12z M15 15l5 5 M10 7v6 M7 10h6"/></svg>Perbesar</span>
+                </button>
+              </div>
+            </article>
+            <article role="tabpanel" id="m-4" aria-labelledby="m-tab-4" class="mission-pane" hidden>
+              <div class="mission-art"><h3>Aplikasi<br>Kasir</h3></div>
+              <div class="mission-body">
+                <div class="mission-text">
+                  <h4>Aplikasi Kasir Sederhana</h4>
+                  <p>Aplikasi kasir berbasis web yang mampu menghitung subtotal, diskon otomatis, kembalian pembayaran, serta menampilkan ringkasan transaksi secara dinamis.</p>
+                </div>
+                <button type="button" class="shot" data-full="assets/proyek-4.jpg" data-alt="Aplikasi kasir dengan form input dan struk pembayaran" data-caption="Aplikasi Kasir: hasil perhitungan dan struk pembayaran" aria-label="Perbesar foto: Aplikasi Kasir: hasil perhitungan dan struk pembayaran">
+                  <img src="assets/proyek-4.jpg" alt="Aplikasi kasir dengan form input dan struk pembayaran" loading="lazy">
+                  <span class="shot-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 100 12 6 6 0 000-12z M15 15l5 5 M10 7v6 M7 10h6"/></svg>Perbesar</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK: slot inventori -->
+    <section id="kontak" class="section">
+      <div class="container-xl">
+        <h2 class="sec-title">Kontak</h2>
+        <!-- GANTI: href = tujuan klik (mailto / wa.me / github / instagram), data-copy = teks yang disalin -->
+        <div class="row g-4">
+          <div class="col-sm-6">
+            <div class="slot-card">
+              <a class="slot" href="mailto:faizsyah122@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>
+                <span class="slot-label">email</span>
+                <strong>faizsyah122@gmail.com</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="email@contoh.com" data-label="Email" aria-label="Salin Email">Salin</button>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="slot-card">
+              <a class="slot" href="https://wa.me/6283835758092" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg>
+                <span class="slot-label">WhatsApp</span>
+                <strong>+62 838-3575-8092</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="+62 000-0000-0000" data-label="WhatsApp" aria-label="Salin WhatsApp">Salin</button>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="slot-card">
+              <a class="slot" href="https://github.com/FzChessz" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5 M16 7l5 5-5 5 M14 4l-4 16"/></svg>
+                <span class="slot-label">GitHub</span>
+                <strong>github.com/FzChessz</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="https://github.com/username" data-label="GitHub" aria-label="Salin GitHub">Salin</button>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="slot-card">
+              <a class="slot" href="https://www.instagram.com/arnheid______" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z M12 8a4 4 0 100 8 4 4 0 000-8z M17 7h.01"/></svg>
+                <span class="slot-label">Instagram</span>
+                <strong>@arnheid______</strong>
+              </a>
+              <button type="button" class="copy-btn" data-copy="@username" data-label="Instagram" aria-label="Salin Instagram">Salin</button>
+            </div>
+          </div>
+        </div>
+        <p class="note text-center">Klik kartu untuk membuka aplikasinya, atau tombol Salin untuk menyalin.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">&copy; 2026 NAMA &middot; Portofolio</footer>
+
+  <!-- Lightbox perbesar foto -->
+  <dialog id="lightbox" aria-label="Pratinjau foto">
+    <div class="lb-bar">
+      <p class="lb-caption" id="lbCaption"></p>
+      <div class="lb-tools">
+        <button type="button" class="lb-btn" id="lbOut" aria-label="Perkecil">&minus;</button>
+        <span class="lb-zoom" id="lbZoom" aria-live="polite">100%</span>
+        <button type="button" class="lb-btn" id="lbIn" aria-label="Perbesar">+</button>
+        <button type="button" class="lb-btn" id="lbReset" aria-label="Kembali ke ukuran pas">Pas</button>
+        <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Tutup">Tutup</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+    <p class="lb-help">Klik foto untuk zoom, geser untuk menggeser, tekan Esc untuk menutup.</p>
+  </dialog>
+
+  <div class="toast-cyber" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
